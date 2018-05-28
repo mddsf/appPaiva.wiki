@@ -1,0 +1,1 @@
+Aplicativo desenvolvido para fazer alterações na base do sistema de vendas da empresa HTq, requer acesso ao servidor, o ip do mesmo e a câmera do dispositivo. Como o uso necessita de uma API local, qualquer pessoa pode baixar para ver mas não terá funcionalidade.
